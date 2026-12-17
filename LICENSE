@@ -1,0 +1,11 @@
+Grabbit
+Copyright (c) 2026 Bully. All rights reserved.
+
+You may install and use Grabbit free of charge. You may not copy, modify, resell or
+redistribute it, in whole or in part, without written permission.
+
+Grabbit is provided "as is", without warranty of any kind, express or implied. You use it,
+and install builds with it, at your own risk.
+
+Grabbit is built with open source software under the Apache License 2.0: Kotlin, AndroidX,
+Jetpack Compose, Material Components, WorkManager and OkHttp.
