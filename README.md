@@ -16,11 +16,13 @@ no hunting through the Actions tab, no unzipping artifacts by hand.
 
 1. On your phone, download the newest `grabbit-x.y.z.apk` from [Releases](../../releases/latest).
 2. Open it. Android asks once to allow installs from your browser or file manager.
-3. Sign in with a GitHub token (steps are in the app). Grabbit then updates itself.
+3. Tap **Sign in with GitHub**, enter the code it shows on github.com, then choose which repos
+   Grabbit can see. It gets read-only access to those repos and nothing else. Grabbit then
+   updates itself.
 
-### Token permissions
+### Prefer a token?
 
-Make a [fine-grained token](https://github.com/settings/personal-access-tokens/new) with:
+Tap **Use a token instead** and make a [fine-grained token](https://github.com/settings/personal-access-tokens/new) with:
 
 - *Repository access*: all repositories, or just the ones you want.
 - *Repository permissions*: **Actions: Read** and **Contents: Read**.
@@ -28,7 +30,7 @@ Make a [fine-grained token](https://github.com/settings/personal-access-tokens/n
 
 ## Privacy
 
-Grabbit has no server and collects nothing. Your token is encrypted on the phone with the Android
+Grabbit has no server and collects nothing. Your sign-in is encrypted on the phone with the Android
 Keystore and is only ever sent to GitHub's API. Downloads stay in Grabbit's private storage and are
 deleted after install.
 
